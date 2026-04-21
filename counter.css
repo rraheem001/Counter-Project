@@ -1,0 +1,27 @@
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: sans-serif;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    background-color: gray;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+#span {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.btn {
+    padding: 10px 20px ;
+    border-radius: 15px;
+    border: 2px solid black;
+}
